@@ -6,8 +6,13 @@ Targeted is fabric-only mod, that adds animated functionality to your crosshair.
 
 - Health indicator, when targeting a living entity.
 - Redstone level indicator, when targeting the redstone wire block.
+- Composter level indicator, when targeting the composter.
 - Changes shape to circle when targeting other entities.
-- Changes shape when targeting waxed block.
+- Changes shape when targeting special blocks, such as:
+    - Waxed blocks
+    - Suspicious sand and suspicious gravel
+    - Jukeboxes containing a music disc
+    - Twisting vines, weeping vines, and kelp at maximum age
 - Support for custom resourcepack-driven crosshair modes.
 
 Check [the wiki](https://github.com/icreray/Targeted/wiki) to learn how to make your own modes.
