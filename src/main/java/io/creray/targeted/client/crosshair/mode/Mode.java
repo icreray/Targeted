@@ -4,7 +4,6 @@ import io.creray.targeted.client.animation.Animation;
 import io.creray.targeted.client.animation.Track;
 import io.creray.targeted.client.animation.TrackController;
 import io.creray.targeted.client.target.TargetContext;
-import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 
 public final class Mode {
@@ -35,8 +34,8 @@ public final class Mode {
         return this;
     }
 
-    public void extract(GuiGraphicsExtractor guiGraphics, DeltaTracker deltaTracker) {
-        updateTracks(deltaTracker.getGameTimeDeltaTicks());
+    public void extract(GuiGraphicsExtractor guiGraphics) {
+        updateTracks(guiGraphics.deltaTracker().getGameTimeDeltaTicks());
         for (var animation : animations) {
             animation.extractFrame(guiGraphics);
         }

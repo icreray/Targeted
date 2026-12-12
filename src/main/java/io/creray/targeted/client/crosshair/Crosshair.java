@@ -4,7 +4,6 @@ import io.creray.targeted.client.crosshair.mode.Mode;
 import io.creray.targeted.client.crosshair.mode.ModeMap;
 import io.creray.targeted.client.crosshair.mode.ModeSelector;
 import io.creray.targeted.client.target.Target;
-import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import org.jetbrains.annotations.Nullable;
 
@@ -36,8 +35,8 @@ public final class Crosshair {
         }
     }
 
-    public void extract(GuiGraphicsExtractor guiRenderer, DeltaTracker deltaTracker) {
-        currentMode.extract(guiRenderer, deltaTracker);
+    public void extract(GuiGraphicsExtractor guiGraphics) {
+        currentMode.extract(guiGraphics);
     }
 
     private void selectNextMode() {
